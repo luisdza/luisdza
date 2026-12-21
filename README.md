@@ -10,4 +10,4 @@ I'm interested in building systems that not only produce answers, but help us un
 - 📊 Previously co-organised the [Johannesburg R User Group](https://www.rusergroup.co.za) (currently on hiatus).
 - 🤝 Open to collaborating on open-source projects and growing local technical communities.
 
-[Consulting — Syeop](https://www.syeop.com) · [Writing — Grow in Consultation](https://growinconsultation.com)
+[| Consulting: Syeop |](https://www.syeop.com) · [| Writing: Grow in Consultation |](https://growinconsultation.com)
