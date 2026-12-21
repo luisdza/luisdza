@@ -1,5 +1,13 @@
-### Hi there 👋
+### Hi there, I'm Luis 👋
 
-- 👯 I’m looking to collaborate on [Aerial Mzansi](https://github.com/luisdza/aerialmzansi)
-- 🤔 I’m looking for help with [Johannesburg R User Group](https://www.rusergroup.co.za).
-- 🤔 I’m looking for help with [PyData Johannesburg](https://www.pydata.co.za).
+I'm a data & analytics consultant based in Johannesburg, South Africa.
+
+I'm interested in building systems that not only produce answers, but help us understand when to trust them.
+
+- 🔍 Exploring decision engineering, uncertainty and AI reliability.
+- 🛠️ Building with Python, R, DuckDB and modern data platforms.
+- 🌱 Co-organising [PyData Johannesburg](https://www.pydata.co.za)
+- 📊 Previously co-organised the [Johannesburg R User Group](https://www.rusergroup.co.za) (currently on hiatus).
+- 🤝 Open to collaborating on open-source projects and growing local technical communities.
+
+[Consulting — Syeop](https://www.syeop.com) · [Writing — Grow in Consultation](https://growinconsultation.com)
